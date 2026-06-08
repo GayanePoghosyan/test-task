@@ -28,23 +28,5 @@
     "name": "Standing Desk",
     "category": "Furniture",
     "price": 1199
-  },
-  {
-    "id": 6,
-    "name": "Test",
-    "category": "test12",
-    "price": 112
-  },
-  {
-    "id": 7,
-    "name": "hygjg",
-    "category": "vgh",
-    "price": 456
-  },
-  {
-    "id": 8,
-    "name": "test1",
-    "category": "yreyu",
-    "price": 11
   }
 ]
