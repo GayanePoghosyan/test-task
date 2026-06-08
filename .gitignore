@@ -1,0 +1,19 @@
+node_modules/
+package-lock.json
+
+# Environment & secrets
+.env
+.env.local
+
+# Build output
+frontend/build/
+dist/
+
+# OS & editor
+.DS_Store
+Thumbs.db
+*.log
+
+# Test / temp
+coverage/
+*.tmp
